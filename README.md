@@ -24,18 +24,22 @@ Korhogo is a remarkable city in Côte d'Ivoire. But before its octopus centralit
 <!-- network:start -->
 ## Work
 
-- [Katabase](https://mauktenieb.github.io/katabase/): the Burrows, with the albums and clips of the Korhogo Fauna.
+- [Katabase](https://mauktenieb.github.io/katabase/) / [Burrows](https://mauktenieb.github.io/burrows/): the presentation of Mauk Tenieb and the Korhogo world: the Korhogo Fauna, aka Hordalék or the Masks, their albums and clips.
 - [Insert Koin](https://mauktenieb.github.io/insertkoin/): an arcade cabinet in the browser and the Kaves of the motel (KorhogOS, the TV, the Video Kave, the DVD player).
   - Korong!: air-puck against the eighteen Masks; each Mask plays by its stats and a signature move.
   - Fauna Chess: fairy chess against the Fauna.
   - Faunarratik: a tale built from the sheets of the Masks. Still alpha test.
   - FaunInvaders: the eighteen Masks march and drop bombs, each Mask in its own way.
-  - [PhotoFauna](https://mauktenieb.github.io/insertkoin/fotofauna.html): a photo editor with 2K effekts from 44 photo apps. Still beta test.
-- [3615](https://mauktenieb.github.io/3615/): the MiniTale, a Minitel in the browser, with 3615 KORHOGO, the Kaves, KALABASS and the Hall of Kave.
+  - [SkopoRhogo](https://mauktenieb.github.io/insertkoin/skoporhogo/): the Korhogo Fauna live in an isometric motel room.
+  - [Kabine](https://mauktenieb.github.io/kabine/) / [KorhoBot](https://mauktenieb.github.io/korhobot/) / [BotRhogo](https://mauktenieb.github.io/botrhogo/): a KorhoBot game; the Korhogo Fauna play it on the arcade cabinet of SkopoRhogo. You pilot a 55 m robot from its cab against giant monsters, inside a city.
+  - [Kamera](https://mauktenieb.github.io/insertkoin/kamera/): the camera and sound recorder, with 1,998 looks from 2010s photo apps. [VCR](https://mauktenieb.github.io/insertkoin/vcr/) opens either this camera or the TV of the room, drawn at random.
+  - [Musik](https://mauktenieb.github.io/insertkoin/musik/) / [Zene](https://mauktenieb.github.io/insertkoin/zene/): a sequencer of 15 to 21 steps, the Masks as figurines on a walnut bench, a turntable for sound and video.
+  - [StudioRhogo](https://mauktenieb.github.io/studio/): a 32-track studio that syncs a film to the music.
+- [MiniTale](https://mauktenieb.github.io/3615/): the Minitel of the Korhogo Fauna: messages, Koins, Kurations, the Hall of Kave.
 
 ## C7H5N3O6's Workshop
 
-The tools of the work: [method](https://github.com/MaukTenieb/method) (how Insert Koin and its repos get built, prose rules), [curators](https://github.com/MaukTenieb/curators), [Detour](https://github.com/MaukTenieb/detour), [RepoRhogo](https://github.com/MaukTenieb/reporhogo), [KorhoTube](https://github.com/MaukTenieb/korhotube), [KorhoName](https://github.com/MaukTenieb/Korhoname), [FaunaTor](https://github.com/MaukTenieb/faunator), [TorView](https://github.com/MaukTenieb/torview).
+The tools of the work: [method](https://github.com/MaukTenieb/method) (how Insert Koin and its repos get built, prose rules), [curators](https://github.com/MaukTenieb/curators), [Kabine](https://github.com/MaukTenieb/kabine), [StudioRhogo](https://github.com/MaukTenieb/studio), [Detour](https://github.com/MaukTenieb/detour), [RepoRhogo](https://github.com/MaukTenieb/reporhogo), [KorhoTube](https://github.com/MaukTenieb/korhotube), [KorhoName](https://github.com/MaukTenieb/Korhoname), [FaunaTor](https://github.com/MaukTenieb/faunator), [TorView](https://github.com/MaukTenieb/torview).
 <!-- network:end -->
 
 Code under MIT, method under CC BY 4.0, Korhogo material reserved (characters, names, marks, lore, texts, images, videos, music). Credit for any reuse: Mauk Tenieb & Korhogo. A person may use an AI assistant to read, explain and adapt the code and the method; training of AI models: reserved. Details: LICENSE.
